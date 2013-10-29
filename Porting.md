@@ -24,7 +24,7 @@ Both of the technologies had classes named Accelerometer (QAccelerometer in Qt) 
 
 The saving and restoring of the calibration value was done in quite same way in both technologies.
 
-In Qt there is class called QSettings which knows how to store application parameters to the persistent storage. In the .Net framework there is consept called Isolated Storage to store and retrieve application data to the persistent storage. Class QSettings in Qt and class `System.IO.IsolatedStorage.IsolatedStorageSettings` in .Net both had similar way to save and restore key-value pairs to the application's persistent storage.
+In Qt there is class called QSettings which knows how to store application parameters to the persistent storage. In the .Net framework there is consept called Isolated Storage to store and retrieve application data to the persistent storage. Class `QSettings` in Qt and class `System.IO.IsolatedStorage.IsolatedStorageSettings` in .Net both had similar way to save and restore key-value pairs to the application's persistent storage.
 
 ## Screen orientation
 
