@@ -1,6 +1,6 @@
-![Bubble Level running in emulator.](https://raw.github.com/nokia-developer/bubble-level-wp/master/doc/BubbleLevelSilverlight.png)
+![Bubble Level running in emulator.](/doc/BubbleLevelSilverlight.png?raw=true)
 
-This page describes the implementation of the application. For more information about the porting of the application can be found from the [porting story page](https://github.com/nokia-developer/bubble-level-wp/wiki/Porting).
+This page describes the implementation of the application. For more information about the porting of the application can be found from the [porting story page](https://github.com/Microsoft/bubble-level-wp/wiki/Porting).
 
 ## Reading the accelerometer information
 
